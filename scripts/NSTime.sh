@@ -1,5 +1,4 @@
-#!/usr/bin/env bash
-# NSTime main experiments. Run from the repository root. Seed 2024, MSE loss.
+
 set -eu
 
 # ETTh1
